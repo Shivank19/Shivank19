@@ -169,7 +169,7 @@ November 2023 – May 2025
 2025 – 2027 (expected)
 
 **B.Tech in Computer Science** · GGSIPU
-2020 – 2024
+2019 – 2023
 
 ## Get in touch
 
