@@ -1,42 +1,184 @@
-<h1 align="center">Hi 👋, I'm Shivank</h1>
-<h3 align="center">A Software Developer & Machine Learning Enthusiast</h3>
+# Shivank Sapra
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shivank19&label=Profile%20views&color=0e75b6&style=flat" alt="shivank19" /> </p>
+**Machine Learning Researcher | Computational Biology | Quantitative Finance**
 
-- 🌱 I’m currently learning **Blockchain**
+M.S. Computer Science, University of Minnesota Twin Cities · Expected 2027  
+Graduate Student Researcher, Visual Intelligence Lab
 
-- 💬 Ask me about **Machine Learning, Computer Vision, Data Science**
+[Portfolio](https://shivanksapra.netlify.app/) ·
+[LinkedIn](https://www.linkedin.com/in/shivank-sapra/) ·
+[Résumé](https://shivanksapra.netlify.app/resume.pdf) ·
+[Email](mailto:sapra013@umn.edu)
 
-- 📫 How to reach me **shivank.sapra@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/shsap19" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="shsap19" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/shivank-sapra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shivank-sapra" height="30" width="40" /></a>
-</p>
+## About me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+I am a graduate researcher in computer science interested in developing
+machine learning methods for scientific discovery and quantitative
+decision-making.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shivank19&show_icons=true&locale=en&layout=compact" alt="shivank19" /></p>
+My research interests span deep learning, representation learning,
+computational biology, genomic sequence modeling, and financial machine
+learning. I am particularly interested in how domain knowledge can
+inform model architectures, improve generalization, and make predictions
+more reliable.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shivank19&show_icons=true&locale=en" alt="shivank19" /></p>
+At the University of Minnesota's Visual Intelligence Lab, I work on
+AI-assisted biomedical literature exploration, evidence retrieval,
+and interactive scientific discovery.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shivank19&" alt="shivank19" /></p>
+Previously, I worked as a Software Development Engineer at
+Teleperformance, developing full-stack applications, optimizing
+database queries, and building real-time collaborative software.
 
+I am interested in research and engineering opportunities in machine
+learning, computational biology, AI for science, and quantitative finance.
 
+## Research interests
 
-<!--
-**Shivank19/Shivank19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| Area | Interests |
+|---|---|
+| Machine Learning | Deep learning architectures, representation learning, generalization, uncertainty estimation |
+| Computational Biology | Genomic sequence modeling, biological invariances, computational pathology, biomedical AI |
+| Quantitative Finance | Financial NLP, statistical learning, predictive modeling, alternative data |
+| Multimodal AI | Vision-language models, medical imaging, cross-modal representation learning |
+| AI Systems | Efficient inference, retrieval-augmented generation, model evaluation, research software |
 
-Here are some ideas to get you started:
+## Selected research and projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [HelixRT](https://github.com/Shivank19/HelixRT)
+**Symmetry-aware genomic deep learning and inference optimization**
+
+Investigating how reverse-complement symmetry in DNA sequences can
+inform neural network architectures and improve inference efficiency.
+
+- Evaluated reverse-complement invariant CNNs against conventional CNNs
+  across three training seeds.
+- Achieved 0.8144 mean held-out AUROC with zero observed
+  reverse-complement classification disagreement.
+- Implemented canonical sequence caching and batch deduplication
+  for redundant inference requests.
+
+`PyTorch` `Genomics` `Deep Learning` `Inference Optimization`
+
+### [LATTICE](https://github.com/Shivank19/Lattice)
+**Graph representation learning for computational pathology**
+
+Investigating whether learned graph representations can capture
+the spatial organization of biological tissues more effectively
+than conventional image-level and morphological features.
+
+- Exploring intercellular connectivity and tissue architecture.
+- Working with histopathology images from the MoNuSeg dataset.
+
+`Graph Representation Learning` `Computational Pathology`
+`Bioimage Analysis`
+
+*Research in progress.*
+
+### [Linguistic Precursors to Financial Restatements](https://github.com/Shivank19/CSCI5541-Final-Project)
+**Financial NLP and predictive modeling**
+
+A collaborative study investigating whether linguistic patterns in
+corporate earnings calls contain predictive information about
+subsequent financial restatements.
+
+- Constructed a labeled dataset of 198 earnings call transcripts,
+  including 66 positive and 132 control samples.
+- Used temporally aligned SEC disclosures and company-disjoint
+  evaluation splits.
+- Investigated linguistic signals associated with corporate
+  financial reporting risk.
+
+`Financial NLP` `FinBERT` `Longformer` `Machine Learning` `SEC EDGAR`
+
+### [CXR-Sentry](https://github.com/Shivank19/CXR-Sentry)
+**Risk-aware chest X-ray report generation**
+
+A collaborative multimodal machine learning project investigating
+the reliability of automatically generated radiology reports
+and risk-aware review prioritization.
+
+My contribution focused on vision-conditioned report generation,
+model training, inference, and experimental analysis of image dependence.
+
+[Generator methodology](https://github.com/Shivank19/CXR-Sentry/blob/HEAD/docs/generator.md)
+
+`PyTorch` `Vision-Language Models` `Medical Imaging`
+`Clinical NLP` `Transformers`
+
+### [CrossBranch](https://github.com/Shivank19/CrossBranch)
+**AI-assisted biomedical evidence exploration**
+
+A research system for investigating scientific questions across
+biomedical literature through hybrid retrieval, source-grounded
+synthesis, and interactive evidence visualization.
+
+- Hybrid lexical and semantic retrieval using TF-IDF and PubMedBERT.
+- Cross-paper comparison of findings and experimental conditions.
+- Passage-level provenance and citation validation.
+- Interactive exploration of biological relationships and
+  candidate research connections.
+
+`Biomedical NLP` `Information Retrieval` `RAG` `PubMedBERT`
+`Python` `FastAPI` `React`
+
+### [MediRAG](https://github.com/Shivank19/medical-lit-rag)
+**Retrieval-augmented generation for medical literature**
+
+An end-to-end retrieval and question-answering system over PubMed
+literature on mRNA cancer vaccines and immunotherapy, with
+source-grounded generation and an evaluation pipeline.
+
+[Demo](https://huggingface.co/spaces/shivank19/MediRAG)
+
+`LLMs` `RAG` `ChromaDB` `Sentence Transformers` `RAGAS`
+
+## Additional projects
+
+- [Kleros](https://github.com/Shivank19/Kleros) —
+  AI-assisted healthcare claim auditing with evidence-backed
+  recommendations and human review.
+- [Image Super-Resolution](https://github.com/Shivank19/Image-Super-Resolution-SRGAN) —
+  Generative adversarial networks for image reconstruction.
+- [MR-ExitReady](https://github.com/Shivank19/MR-ExitReady) —
+  Mixed-reality room understanding and spatial interaction
+  using Meta Quest 3.
+
+## Technical background
+
+| Category | Technologies and methods |
+|---|---|
+| Programming | Python, C#, JavaScript, TypeScript, SQL |
+| Machine Learning | PyTorch, Scikit-learn, Hugging Face Transformers, CNNs, GANs |
+| Scientific Computing | NumPy, Pandas, SciPy, Matplotlib |
+| NLP and Retrieval | BERT, PubMedBERT, Sentence Transformers, RAG, ChromaDB |
+| Research Methods | Experimental design, model evaluation, ablation studies, benchmarking |
+| Software Engineering | FastAPI, React, Node.js, .NET, PostgreSQL, Git, Docker |
+
+## Experience and education
+
+**Graduate Student Researcher** · University of Minnesota
+Visual Intelligence Lab · June 2026 – Present
+
+**Software Development Engineer** · Teleperformance
+November 2023 – May 2025
+
+**M.S. in Computer Science** · University of Minnesota Twin Cities
+2025 – 2027 (expected)
+
+**B.Tech in Computer Science** · GGSIPU
+2020 – 2024
+
+## Get in touch
+
+I welcome conversations about machine learning research,
+computational biology, quantitative finance, and research
+collaborations.
+
+Minneapolis, Minnesota, USA
+
+[Email](mailto:sapra013@umn.edu) ·
+[LinkedIn](https://www.linkedin.com/in/shivank-sapra/) ·
+[Portfolio](https://shivanksapra.netlify.app/)
